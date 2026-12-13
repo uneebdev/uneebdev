@@ -1,59 +1,134 @@
+
 # Hi, I'm Uneeb Ahmed 👋
 
-### Aspiring Data Analyst | Software Developer | Future Data Engineer
+### Flutter Developer | Cross-Platform Mobile Application Developer
 
-I’m a final-year **BS Information Technology** student with professional experience as a **Junior Flutter Developer**. I'm currently transitioning into **Data Analytics**, building practical projects in **SQL**, **Python**, **PostgreSQL**, and **Power BI**.
+I'm a passionate **Mobile Application Developer** with professional experience in building modern, scalable, and user-friendly Android and iOS applications using **Flutter and Dart**.
 
-I enjoy solving real-world business problems with data and continuously improving my analytical and technical skills.
-
----
-
-## 🚀 Current Focus
-
-* 📊 Building interactive Power BI dashboards
-* 🗄 Learning advanced SQL & PostgreSQL
-* 🐍 Developing Python data analysis projects
-* 📈 Exploring data modeling and ETL concepts
-* 💼 Preparing for Data Analyst opportunities
+I specialize in transforming business ideas into reliable mobile solutions, from UI implementation and application architecture to API integration and production deployment. I have independently developed and published applications on both the **Google Play Store** and **Apple App Store**.
 
 ---
 
-## 🛠 Tech Stack
+## 🚀 What I Do
 
-### Data Analytics
+- 📱 Cross-platform Android & iOS application development
+- 🎨 Modern, responsive, and user-friendly interfaces
+- 🔗 REST API integration
+- 🏗️ Scalable application architecture
+- ⚡ Application performance optimization
+- 🧩 State management using Riverpod
+- 🚀 Google Play Store & Apple App Store deployment
+
+---
+
+## 🛠️ Tech Stack
+
+### Mobile Application Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=postgres,python" />
-<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio" />
 </p>
 
-### Software Development
+### Architecture & State Management
 
 <p>
-<img src="https://skillicons.dev/icons?i=flutter,dart,nodejs,express,mongodb,git,github,vscode" />
+<img src="https://img.shields.io/badge/Riverpod-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+<img src="https://img.shields.io/badge/Clean_Architecture-009688?style=for-the-badge" />
+<img src="https://img.shields.io/badge/GoRouter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+<img src="https://img.shields.io/badge/REST_APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
 </p>
+
+### Development Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+</p>
+
+---
+
+## 💼 Professional Experience
+
+### Cross-Platform Application Developer — MGC
+
+- Independently developed the MGC mobile application using Flutter.
+- Developed cross-platform solutions for Android and iOS.
+- Managed the complete mobile application development lifecycle.
+- Successfully published the application on Google Play Store and Apple App Store.
+
+### Junior Flutter Developer — Chakwal IT House
+
+**June 2025 – January 2026**
+
+- Developed and maintained cross-platform mobile applications.
+- Implemented responsive and user-friendly interfaces.
+- Integrated REST APIs and application features.
+- Worked on debugging and application performance improvements.
 
 ---
 
 ## 📌 Featured Projects
 
-### 📊 Sales Performance Dashboard
+### 📱 MGC — Published Mobile Application
 
-Interactive Power BI dashboard featuring KPI cards, sales trends, category analysis, and dynamic filters.
+A production mobile application independently developed using Flutter and published on both Android and iOS platforms.
 
-### 🗄 SQL Portfolio
+**Key Highlights:**
 
-A collection of SQL solutions covering Joins, CTEs, Window Functions, Aggregations, and database design.
+- Cross-platform mobile application
+- Independent application development
+- Complete development lifecycle
+- Production deployment
 
-### 🐍 Python Data Analytics
+**Available on:**
 
-Projects focused on data cleaning, preprocessing, automation, and exploratory data analysis.
+<a href="https://play.google.com/store/apps/details?id=com.miangroupdigital.mgc">
+<img src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white" />
+</a>
+
+---
+
+### 🛒 Digi Store — Delivery Management Platform
+
+A multi-role delivery management application developed as my Final Year Project, connecting customers, store owners, and delivery riders through a unified platform.
+
+**Key Features:**
+
+- Customer application
+- Store owner management
+- Delivery rider management
+- Order placement and management
+- Multi-role application architecture
+
+**Technologies:** Flutter · Dart
+
+---
+
+### 🤖 AI Signum Pro — Location-Based Advertising Platform
+
+An AI-powered advertising platform that connects merchants with participants through location-based promotional walking campaigns.
+
+Merchants create campaigns with designated walking routes and provide branded merchandise. Participants enroll in campaigns, promote businesses by wearing branded clothing, and earn rewards upon completing assigned routes.
+
+**Key Features:**
+
+- AI chatbot
+- Merchant campaign management
+- Customer campaign enrollment
+- GPS-based walking routes
+- Participant rewards
+- Brand promotion
+
+**Technologies:** Flutter · Dart · AI Integration · Location Services
+
+---
 
 ### 🌐 Personal Portfolio
 
-A modern portfolio website built with Next.js and Tailwind CSS to showcase my journey into Data Analytics.
+A modern, responsive portfolio website showcasing my professional experience, technical expertise, and mobile application projects.
+
+**Technologies:** Next.js · TypeScript · Tailwind CSS
+
+[Visit My Portfolio](https://portfolio-beta-three-o327wbaqxu.vercel.app/)
 
 ---
 
@@ -61,38 +136,68 @@ A modern portfolio website built with Next.js and Tailwind CSS to showcase my jo
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=uneebdev&show_icons=true&theme=tokyonight&hide_border=true" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=uneebdev&layout=compact&theme=tokyonight&hide_border=true" />
 
+</p>
+
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=uneebdev&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
 
-## 📚 Currently Learning
+## 📚 Currently Exploring
 
-* Advanced SQL
-* PostgreSQL
-* Power BI
-* Python for Data Analysis
-* Data Modeling
-* ETL
-* Data Warehousing
+- Advanced Flutter application architecture
+- Advanced Riverpod state management
+- Mobile application security
+- Application performance optimization
+- Automated testing and CI/CD
+- Native Android and iOS integrations
+- AI-powered mobile applications
 
 ---
 
-## 🎯 2026 Goals
+## 🎯 Professional Goals
 
-* ✅ Build 10 Power BI Dashboards
-* ✅ Complete 100+ SQL Problems
-* ✅ Build 10 Python Data Projects
-* ✅ Land my first Data Analyst role
-* ✅ Grow into Data Engineering
+- Build scalable, production-ready mobile applications.
+- Deliver impactful digital solutions for businesses.
+- Develop innovative AI-powered mobile experiences.
+- Collaborate with businesses and international clients.
+- Grow as a professional mobile application engineer.
 
 ---
 
 ## 🤝 Let's Connect
 
-* 📧 Email: **[uneebdev@gmail.com](mailto:uneebdev@gmail.com)**
-* 💼 LinkedIn: https://linkedin.com/in/uneeb-ahmed-dev
-* 🌐 Portfolio: https://portfolio-beta-three-o327wbaqxu.vercel.app/
+Have an application idea, a business problem to solve, or a professional opportunity? I'm always interested in building meaningful digital solutions and collaborating on exciting projects.
+
+<p>
+<a href="mailto:uneebdev@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://linkedin.com/in/uneeb-ahmed-dev">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://github.com/uneebdev">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://portfolio-beta-three-o327wbaqxu.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-009688?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+</p>
+
+---
+
+<p align="center">
+  <b>Turning ideas into meaningful mobile experiences.</b>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=uneebdev&label=Profile%20Views&color=009688&style=flat" />
+</p>
